@@ -27,6 +27,7 @@ nvidia | 621.12 | - | - | https://nvidia.custhelp.com/app/answers/detail/a_id/59
 exe:twfc.exe | -nosplash | No Splash Picture At The Start
 exe:twfc.exe | -nohomedir | Saves In The Game Folder (Fixes Corrupted Saves)
 steam:2358720 | -fileopenlog | Loads pak mods from ~mods by turning off the pak signature check
+steam:208650 | -nologo | Skip logo/intro videos
 
 [affinity]
 ; Games that fail on a processor with many cores and run when they get fewer
