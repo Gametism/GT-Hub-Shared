@@ -1,8 +1,8 @@
 ; RenderToggler for GT-Hub (0.14.34 and newer) - written by .github/workflows/rendertoggler.yml from the
-; release RenderToggler-1.0.0-EF532. Not edited by hand: a new release writes it anew.
-Version=1.0.0-EF532
-From=https://github.com/Gametism/GT-Hub-Shared/releases/download/RenderToggler-1.0.0-EF532/
+; release RenderToggler-1.0.0-EF533. Not edited by hand: a new release writes it anew.
+Version=1.0.0-EF533
+From=https://github.com/Gametism/GT-Hub-Shared/releases/download/RenderToggler-1.0.0-EF533/
 LICENSE.txt 40aacff72f7b781c00575be9f1a3b42df05cc4735459ad7f965e420f08cd8219
 PROPRIETARY_LICENSE.txt 5f3b36cf7590d31db1bc0f44eba62a4ac6f7d6a693c7b9e10e730058d368262f
-RenderToggler.addon d58d7bf538c164a55deeaa87ee0f5243c8aee44093c07fde922661a29e2ec97e
-RenderToggler.addon64 3bdefedafbaa7c966b0ba63bc86121e6bbf9459d889d11cca83d5f33de5c73f1
+RenderToggler.addon ee920153e8bd4102394ea49a1bc81b5db4ccf96b8d5219743488d3907230f9e4
+RenderToggler.addon64 4cd05fe807eef90426bce544d6e6bac07b229b4e538908225d568214683eaa54
